@@ -9,7 +9,7 @@ function realUrl(url?: string) {
 export default function ProjectList({ projects }: { projects: Project[] }) {
   return (
     <ul className="projects">
-      {projects.map(({ name, image, description, url, tags, year }) => {
+      {projects.map(({ name, image, description, url, tags, year, detail, phone }) => {
         const href = realUrl(url);
         return (
           <li key={name} className="project">
@@ -37,6 +37,12 @@ export default function ProjectList({ projects }: { projects: Project[] }) {
                 </a>
               )}
             </div>
+            {detail && phone && (
+              <div className="project__more">
+                <Print src={detail} alt={`${name}: dalsza część strony`} />
+                <Print src={phone} alt={`${name} na telefonie`} />
+              </div>
+            )}
           </li>
         );
       })}

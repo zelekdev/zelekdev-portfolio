@@ -21,6 +21,8 @@
  *     url: "https://mineshop.pl",             // przycisk „Zobacz projekt”
  *     tags: ["Next.js", "Stripe"],
  *     year: 2026,
+ *     detail: "/portfolio/sklep-2.webp",      // drugi zrzut z komputera, 16:10 (opcjonalnie)
+ *     phone: "/portfolio/sklep-telefon.webp", // zrzut z telefonu, 390 × 844 (razem z detail)
  *   },
  *
  * Kolejność w tablicy = kolejność na stronie.
@@ -33,6 +35,9 @@ export type Project = {
   url?: string;
   tags?: string[];
   year?: number;
+  /** drugi zrzut z komputera i zrzut z telefonu, pokazywane razem */
+  detail?: string;
+  phone?: string;
 };
 
 export type Cover = { image: string; video?: never } | { video: string; image?: never };
@@ -65,7 +70,17 @@ export const categories: Category[] = [
     title: "ItemShopy Minecraft",
     scene: "shop",
     // cover: { image: "https://..." },
-    projects: [],
+    projects: [
+      {
+        name: "KlocekCraft.pl",
+        image: "/portfolio/klocekcraft.webp",
+        detail: "/portfolio/klocekcraft-sklep.webp",
+        phone: "/portfolio/klocekcraft-telefon.webp",
+        description: "ItemShop serwera Minecraft w pikselowym stylu: rangi, klucze i zestawy, vouchery oraz status płatności.",
+        tags: ["Nuxt.js", "Vue", "Tailwind CSS"],
+        year: 2026,
+      },
+    ],
   },
   {
     slug: "panele",

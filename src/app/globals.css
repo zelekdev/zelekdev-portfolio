@@ -107,6 +107,9 @@ dd { margin: 0; font-weight: 500; }
 .sub__intro { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
 .projects { display: grid; gap: var(--space-3xl); margin: 0; padding: var(--space-2xl) 0 0; list-style: none; }
 .project { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--gap-columns); align-items: end; }
+.project__more { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.462fr); gap: var(--gap-columns); }
+.project__more .print { aspect-ratio: 1440 / 900; }
+.project__more .print:last-child { aspect-ratio: 390 / 844; }
 .project__facts { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
 .project__facts h2 { font-size: var(--text-3xl); }
 .project__facts dl { width: 100%; margin: 0; }
