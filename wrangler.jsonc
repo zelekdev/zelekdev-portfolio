@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  // nazwa musi być taka sama jak nazwa Workera w Cloudflare
+  "name": "zelekdev-portfolio",
+  "compatibility_date": "2026-12-01",
+  // strona jest w całości statyczna: `npm run build` zapisuje ją w ./out
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

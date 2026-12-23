@@ -3,8 +3,6 @@ import SubPage from "@/components/SubPage";
 import ProjectList from "@/components/ProjectList";
 import { categories } from "@/data/portfolio";
 
-export const instant = false;
-
 export function generateStaticParams() {
   return categories.map((c) => ({ slug: c.slug }));
 }
