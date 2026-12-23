@@ -73,7 +73,7 @@ export const categories: Category[] = [
     scene: "web",
     cover: { image: "https://i.imgur.com/TJPM8L5.png" },
     projects: [
-      { name: "ZelekIcons + ZelekIcons API", image: "https://i.imgur.com/TJPM8L5.png", url: "https://...", tags: ["Next.js"], year: 2026 },
+      { name: "ZelekIcons + ZelekIcons API", image: "https://i.imgur.com/TJPM8L5.png", url: "https://icons.z3lekdev.pl", tags: ["Next.js"], year: 2026 },
     ],
   },
 ];

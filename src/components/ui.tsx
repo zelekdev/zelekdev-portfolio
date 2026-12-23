@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const DISCORD_URL = "https://discord.gg/";
+export const DISCORD_URL = "https://discord.gg/mX34GErzKG";
 
 type BtnProps = { href: string; children: string; variant?: "primary" | "quiet"; external?: boolean };
 
