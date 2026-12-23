@@ -1,0 +1,31 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Split Studio",
+  "theme": "Blueprint",
+  "axes": "mid/geometric-sans/neutral",
+  "hero": "Stage",
+  "nav": "slab",
+  "footer": "index columns under a title block",
+  "imagery": "the product",
+  "photos": [],
+  "entry": "split",
+  "fingerprint": "drenched blue, sticky 3D product",
+  "sections": [
+   "Hero",
+   "Steps",
+   "Register",
+   "Tools",
+   "Footer"
+  ],
+  "signature": "ZelekIcons screen taken apart in 3D, assembled by scroll",
+  "waived": [
+   "26b",
+   "28b"
+  ],
+  "prompt": "portfolio redesign, three.js",
+  "date": "2026-12-23"
+ }
+]
