@@ -72,6 +72,15 @@ export const categories: Category[] = [
     // cover: { image: "https://..." },
     projects: [
       {
+        name: "FrostHC",
+        image: "/portfolio/frosthc.webp",
+        detail: "/portfolio/frosthc-sklep.webp",
+        phone: "/portfolio/frosthc-telefon.webp",
+        description: "Strona i ItemShop serwera Minecraft w zimowym klimacie: doładowanie portfela w trzech krokach, vouchery i podgląd skina gracza.",
+        tags: ["Next.js", "React", "Tailwind CSS"],
+        year: 2026,
+      },
+      {
         name: "KlocekCraft.pl",
         image: "/portfolio/klocekcraft.webp",
         detail: "/portfolio/klocekcraft-sklep.webp",
