@@ -80,15 +80,6 @@ export const categories: Category[] = [
         tags: ["Next.js", "React", "Tailwind CSS"],
         year: 2026,
       },
-      {
-        name: "KlocekCraft.pl",
-        image: "/portfolio/klocekcraft.webp",
-        detail: "/portfolio/klocekcraft-sklep.webp",
-        phone: "/portfolio/klocekcraft-telefon.webp",
-        description: "ItemShop serwera Minecraft w pikselowym stylu: rangi, klucze i zestawy, vouchery oraz status płatności.",
-        tags: ["Nuxt.js", "Vue", "Tailwind CSS"],
-        year: 2026,
-      },
     ],
   },
   {
